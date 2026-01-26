@@ -1,5 +1,5 @@
 ### Hi there 👋, Tarikul Hasan Shuvo
-I am a Full Stack Developer with 4+ years of experience using different technology like ( Laravel, Vue JS, React JS etc.). I have good skills in Problem Solving & OOP. Passionate about learning new technology
+I am a Full Stack Developer with 6+ years of experience using different technology like ( Laravel, Vue JS, React JS etc.). I have good skills in Problem Solving & OOP. Passionate about learning new technology
 and skills.
 
 Special Skill: 
