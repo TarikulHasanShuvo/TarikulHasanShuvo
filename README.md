@@ -1,55 +1,32 @@
 ### Hi there 👋, Tarikul Hasan Shuvo
-I am a Full Stack Developer with 6+ years of experience using different technology like ( Laravel, Vue JS, React JS etc.). I have good skills in Problem Solving & OOP. Passionate about learning new technology
-and skills.
+With 7 years of experience, I currently lead core engineering on a Social Media platform at SELISE Bangladesh, one of Switzerland's leading urban community and lifestyle platforms, serving 500,000+ active users and delivering 250,000+ daily newsletters across multiple cities.
+I build fast, reliable, and scalable web platforms, from database design and REST APIs to pixel-perfect user interfaces.
 
-Special Skill: 
-I build frontend exactly like mockup design (Pixel Perfect) with backend.
+WHAT I DO BEST :-
+▪ Backend & API Engineering: Laravel (Liveware, Octane, Passport, Sanctum, Horizon, Socialite, Backpack, Sail), REST APIs, and decoupled headless CMS architecture
+▪ Scalable Systems: queues, scheduled jobs, Redis-backed workers, real-time features with WebSockets/Socket.IO, and database optimization
+▪ Search & Intelligence: Elasticsearch full-text search with OCR-assisted image recognition (Google Vision API, Tesseract)
+▪ Full-Stack Delivery: Vue.js/Nuxt, React/Next.js, React Native, and Electron.js, with UI built pixel-perfect to the mockup
+▪ Payments & Integrations: Stripe, PayPal, SSLCommerz, RaiseNow, Google APIs, SMS gateways, and third-party APIs
+▪ Cloud & DevOps: Docker, AWS EC2/S3, DigitalOcean, Nginx, Let's Encrypt, and GitHub Actions CI/CD
 
-Technical Skills & Competences
+TECH STACK :-
+Languages: PHP, JavaScript, Python, C, SQL
+Backend: Laravel, Express.js, Node.js,Liveware.
+Frontend: Vue.js, Nuxt, Vuex, Pinia, Vuetify, React, Next.js, Redux Toolkit, Material UI, Svelte, Tailwind CSS, Bootstrap 5, Sass, jQuery
+Mobile & Desktop: React Native, Expo, Electron.js
+Databases: MySQL, MongoDB, Elasticsearch, Redis, IndexedDB (Dexie.js)
+Practices: OOP, SOLID, DRY, Agile delivery, code quality, server management and troubleshooting
 
-I have worked with
+HOW I WORK :-
+I take ownership from requirement analysis to development, deployment, and maintenance. I work closely with product managers, designers, and QA engineers, and I care about clean, maintainable code that the whole team can build on.
 
-Languages : 
-- PHP, JavaScript, C, Python.
+OPEN TO:-
+Senior Software Engineer and Technical Lead roles, remote or hybrid, with product-focused teams in Bangladesh and worldwide.
 
-Backend Frameworks:
-- Laravel.
-
-Frontend:
-- Vue JS, Vuex, ReactJS, Redux, Vuetify, Material UI
-- Vanilla, jQuery, Bootstrap-5, Sass, Tailwind CSS, HTML, CSS
-
-Mobile Development:
-- React Native, EXPO.
-
-Database:
-- MySQL, MongoDB, Elastic Search.
-
-Others : 
-Git, Electron Js, IndexDB, Dexie, Node Js, SOLID, OOP, MERN, Socket.io.
-
-
-Payment Gateway:
-- SSL Commerz (Bangladesh ), Stripe. 
-
-Cloud:
-- Setting up cloud, VPS, AWS EC2 , AWS S3, DigitalOcean.
-- Apache2, Nginx, Reverse proxy, LetsEncrypt.
-- Github Action CI/CD.
-- Server management, Troubleshooting.
-
-
-3rd Party App & Integrations:
-- Laravel Socialite, Passport, WebSocket, Laravel Backpack, Filament.
-- Sail, Horizon, Sanctum, Package Development.
-- Google Vision API, Google Map API,YouTube Video Upload & Show.
-- SMS gateway, Facebook content post API, Twitter content post API.
-- A lot more
-
-Skills: Laraval, Vue JS , React JS, React Native, jQuery, Electron JS, Git, Bootstrap, SCSS etc.
-
-- 🔭 I’m currently working on SELISE Digital Platform 
-- 💬 Ask me about Web Development 
+Let's connect: 
+Email : mthshuvo@gmail.com
+Whatsapp : +8801792812123
 
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/tarikulhasanshuvo)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/tarikulhasanshuvo/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/cbz.shuvo)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://tarikulhasan.netlify.app/)  
